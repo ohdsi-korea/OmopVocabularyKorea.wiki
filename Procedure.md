@@ -1,6 +1,15 @@
-#Procedure mapping suggestion
+# Procedure mapping suggestion
 
-## Case 1. (2020.02.14)
+## Principles
+
+1. 가급적 1:1 mapping을 우선으로 한다.
+
+- 현존하는 standard concept 중 2 개 이상의 concept을 이용해야 한다면, 다른 정보 (person / drug 등)에서 쉽게 유추할 수 있는 정보를 무시한다.
+
+### Case
+
+* Case 1. (2020.02.14)
+
 EDI code | Concept name | Concept synonym
 |---|---|---|
 A1100 | Medical care profound count 3-6, doctor 2· nursing 5 grade | 의료최고도 count 3-6, 의사2·간호5등
@@ -26,5 +35,4 @@ EDI code | Concept name | Concept synonym
 |---|---|---|
 AZ202 | Cancer patient Education, consultation fee- after surgery- General hospital | 암환자 교육·상담료-수술 후_종합병원
 
-4055248(Postoperative procedure education)에 매핑하기로 함. 해당 수가는 수술 후 상담을 위한 것이며, 암 수술이란 정보는 환자의 진단명 또는 수술 기록을 통해 유추할 수 있기 때문에, cancer education대신 postoperative education으로 매핑하기로 함. 
-> 
+> 4055248(Postoperative procedure education)에 매핑하기로 함. 해당 수가는 수술 후 상담을 위한 것이며, 암 수술이란 정보는 환자의 진단명 또는 수술 기록을 통해 유추할 수 있기 때문에, cancer education대신 postoperative education으로 매핑하기로 함. 
