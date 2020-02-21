@@ -72,5 +72,7 @@ Concept ID 1 | Concept name 1| vs | Concept ID 2 | Concept name 2|
 Concept ID 1 | Concept name 1| vs | Concept ID 2 | Concept name 2|
 |---|---|---|---|---|
 46285817 |Provision of specialist intensive care registered nurse escort | vs |46285813|Provision of specialist intensive care medical escort
-
+<s>
 > 상급종합병원-3등급간호관리료적용 일반중환자실입원료 중에서, 상급종합병원에 대한 정보는 visit에서 확인 할 수 있음. 다만, 3등급간호관리료적용에 대한 정보를 포함하려면 registered nurse escort가 더 적합하게 보이지만, 일반중환자실입원료가 간호행위와 의료행위가 모두 포함된 것으로 생각되어 Provision of specialist intensive care medical escort로 매핑하기로 결정.
+</s>
+> 다음 회의시 재논의 필요
