@@ -76,3 +76,16 @@ Concept ID 1 | Concept name 1| vs | Concept ID 2 | Concept name 2|
 > 상급종합병원-3등급간호관리료적용 일반중환자실입원료 중에서, 상급종합병원에 대한 정보는 visit에서 확인 할 수 있음. 다만, 3등급간호관리료적용에 대한 정보를 포함하려면 registered nurse escort가 더 적합하게 보이지만, 일반중환자실입원료가 간호행위와 의료행위가 모두 포함된 것으로 생각되어 Provision of specialist intensive care medical escort로 매핑하기로 결정.
 </s>
 > 다음 회의시 재논의 필요
+> 다음 회의 (2020.06.10) 에서 44804818 Critical care medicine care management로 결정
+
+## Case 9. (2020.06.10)
+Concept ID 1 | Concept name 1| vs | Concept ID 2 | Concept name 2|
+|---|---|---|---|---|
+4295046 |Home health aide service management | vs |42537943|Respite care case management
+> CPT4에 포함되는 4295046 Home health aide service management로 결정
+
+## Case 10. (2020.06.10)
+Concept ID 1 | Concept name 1| vs | Concept ID 2 | Concept name 2|
+|---|---|---|---|---|
+4223087	|Radiation therapy treatment management | vs |4040580|	Making of shielding block for radiotherapy
+> Lead-Shielded Room Patient Care	상급종합병원 납차폐특수치료실입원료
