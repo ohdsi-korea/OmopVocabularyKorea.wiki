@@ -1,3 +1,7 @@
+# Drug 매핑 가이드라인
+
+[drug 가이드라인](https://github.com/ohdsi-korea/OmopVocabularyKorea/wiki/Drug-%EB%A7%A4%ED%95%91-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8)
+
 # Procedure 매핑 가이드라인
 
 [procedure 가이드라인/case reports](https://github.com/ohdsi-korea/OmopVocabularyKorea/wiki/Procedure)
